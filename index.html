@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f0f8ff; /* very light blue */
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .nav-container {
+      background-color: #87cefa; /* light sky blue */
+      padding: 10px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: center;
+    }
+
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+
+    .nav a:hover {
+      color: #0a3d62; /* darker blue hover */
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: white;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #87cefa;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: 2em;
+      color: #1e90ff; /* blue heading */
+    }
+
+    .hero p {
+      color: #333;
+      font-size: 1em;
+    }
+
+    /* Section Layout */
+    section {
+      max-width: 850px;
+      margin: 30px auto;
+      background: white;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      text-align: center;
+      color: #1e90ff;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      text-align: justify;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .gallery-item p {
+      margin-top: 10px;
+      font-size: 0.9em;
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    /* Music Links */
+    #music a {
+      color: #1e90ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    #music a:hover {
+      color: #0a3d62;
+      text-decoration: underline;
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+      font-size: 1em;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #1e90ff;
+      color: white;
+      padding: 15px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav-container">
+    <div class="nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#music">Music</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="home" class="hero">
+    <img src="j.jpg" alt="Profile Photo">
+    <h1>Justin & John's Website!</h1>
+    <p>This is our website</p>
+  </div>
+
+  <section id="intro">
+    <h2>Introduction</h2>
+    <p>This is the page in the showcase of our promanade for this school year and also our last.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>John and Justin have come together to compile all of the pictures in prom to showcase to the people who want to see.</p>
+  </section>
+
+  <section id="gallery">
+    <h2>My Gallery</h2>
+    <div class="gallery">
+
+      <div class="gallery-item">
+        <img src="jj.jpg" alt="Prom Friends">
+        <p>
+          A group of friends posing for a picture on the night that is most memorable to them.
+        </p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="leadership.jpg" alt="Star of the Night">
+        <p>
+          The class getting ready for their final prom together.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="music">
+    <h2>Favorite Music</h2>
+    <p>
+      🎵 
+      <a href="https://open.spotify.com/track/65fpYBrI8o2cfrwf2US4gq?si=57d3e8934b3d4c63" target="_blank">
+       Rewrite the Stars - Zac Efron
+      </a>
+      <br><br>
+      🎶 
+      <a href="https://open.spotify.com/track/4Gg1tYCl7rWR4laKbdtPA4?si=6427a982534646ea" target="_blank">
+        Daylight – David Kushner
+      </a>
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email: johnnjustin@gmail.com</p>
+      <p>Phone: 0000-000-0000</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>By Justin n John.</p>
+  </footer>
+
+</body>
+</html>
